@@ -1,0 +1,1 @@
+Welcome to the Swipp wiki. This wiki contains some documentation on how to build the Swipp core and how to fix many common issues and problems.
